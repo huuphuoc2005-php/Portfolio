@@ -123,13 +123,13 @@ window.POV_DATA = {
         en: "Still saying you're 'too busy', 'the gym is too far', or 'don't know where to start'? Out of excuses soon — I'm building my own Workout at Home app for everyone who prefers training right from their room 😎"
       },
       ctaLabel: {
-        vi: "Hóng / Trải nghiệm App Workout at Home ↗",
-        en: "Check out my Workout at Home App ↗"
+        vi: "Trải nghiệm ngay App PUMP HUB ↗",
+        en: "Try PUMP HUB Workout App ↗"
       },
-      appUrl: "#projects", // <-- Dán link app Workout at Home của bạn vào đây khi deploy / Paste your live app URL here
+      appUrl: "https://home-workout-pwa-nrp2.vercel.app/",
       statusBadge: {
-        vi: "🚧 Đang hoàn thiện · Ứng dụng tập tại nhà",
-        en: "🚧 In Progress · Workout at Home App"
+        vi: "⚡ Đang hoạt động · PUMP HUB (Workout at Home)",
+        en: "⚡ Live · PUMP HUB (Workout at Home)"
       }
     },
     marqueeTopics: {
@@ -722,6 +722,111 @@ Share what clicked for you this week — even a modest note can be the exact map
     /* ======================================================================
        02. DỰ ÁN CÁ NHÂN & CHUYÊN MÔN (PROJECTS)
        ====================================================================== */
+    {
+      id: "project-dau-chu-ban-sung",
+      section: "project",
+      type: "personal",
+      theme: "paper",
+      featured: false,
+      date: "2026-12-20",
+      tags: ["báo chí", "Nôm Dao", "văn hóa"],
+      meta: {
+        vi: "Cá nhân · Web báo chí & di sản chữ Nôm Dao",
+        en: "Personal · Heritage Journalism Web"
+      },
+      externalUrl: "https://chu-nom-ban-sung.vercel.app/",
+      imageUrl: "",
+      title: {
+        vi: "Dấu Chữ Bản Súng — Chuyên trang báo chí về di sản chữ Nôm Dao",
+        en: "Dau Chu Ban Sung — Nom Dao Heritage Script Feature"
+      },
+      excerpt: {
+        vi: "Web báo chí đa phương tiện kể câu chuyện bảo tồn chữ Nôm Dao tại Bản Súng — kết hợp bài viết, tư liệu hình ảnh và trải nghiệm đọc chuyên đề.",
+        en: "A multimedia journalism feature documenting the preservation of the Nom Dao script in Ban Sung, combining narrative reporting and visual archives."
+      },
+      body: {
+        vi: `Chuyên trang báo chí số giới thiệu và lưu giữ giá trị văn hóa của chữ Nôm Dao ở Bản Súng.
+
+## Tác dụng & Nội dung chính
+- Truyền tải câu chuyện gìn giữ chữ viết truyền thống qua bố cục báo chí hiện đại, dễ đọc.
+- Trình bày trực quan các tư liệu chữ viết, nhân vật và bối cảnh văn hóa địa phương.`,
+        en: `A digital journalism feature dedicated to preserving the cultural heritage of the Nom Dao script in Ban Sung.
+
+## Purpose & Content
+- Presents traditional script preservation stories in a clean, editorial web format.
+- Showcases cultural context, local voices, and archival visual documentation.`
+      }
+    },
+    {
+      id: "project-phu-lam-store",
+      section: "project",
+      type: "professional",
+      theme: "cobalt",
+      featured: false,
+      date: "2026-12-18",
+      tags: ["e-commerce", "smart home", "điện dân dụng"],
+      meta: {
+        vi: "Chuyên môn · Web bán hàng thiết bị điện & Smart Home",
+        en: "Professional · Electrical & Smart Home Storefront"
+      },
+      externalUrl: "https://webshopgiadung.vercel.app/",
+      imageUrl: "",
+      title: {
+        vi: "Phú Lâm Store — Thiết bị điện dân dụng & Smart Home chính hãng",
+        en: "Phu Lam Store — Electrical Equipment & Smart Home Shop"
+      },
+      excerpt: {
+        vi: "Website giới thiệu và bán các sản phẩm điện dân dụng, thiết bị nhà thông minh với danh mục rõ ràng giúp khách hàng tra cứu và chọn mua nhanh.",
+        en: "An online storefront for genuine electrical gear and smart home devices with structured categories for fast product discovery."
+      },
+      body: {
+        vi: `Trang web thương mại điện tử phục vụ trưng bày và mua sắm thiết bị điện dân dụng cùng giải pháp Smart Home.
+
+## Tác dụng & Nội dung chính
+- Phân loại danh mục sản phẩm điện dân dụng và thiết bị nhà thông minh trực quan.
+- Giúp khách hàng dễ dàng xem thông số, tìm kiếm sản phẩm và liên hệ đặt mua nhanh.`,
+        en: `An e-commerce storefront showcasing electrical supplies and Smart Home hardware.
+
+## Purpose & Content
+- Organizes electrical and smart home products into clear, browsable categories.
+- Lets customers inspect specs, search items, and place inquiries smoothly.`
+      }
+    },
+    {
+      id: "project-pump-hub-workout",
+      section: "project",
+      type: "personal",
+      theme: "volt",
+      featured: false,
+      date: "2026-12-15",
+      tags: ["fitness", "PWA", "workout at home"],
+      meta: {
+        vi: "Cá nhân · Ứng dụng tập luyện tại nhà (PWA)",
+        en: "Personal · Home Workout Web App (PWA)"
+      },
+      externalUrl: "https://home-workout-pwa-nrp2.vercel.app/",
+      imageUrl: "",
+      title: {
+        vi: "PUMP HUB | OWN YOUR OWN STRENGTH — App tập luyện tại nhà",
+        en: "PUMP HUB | OWN YOUR OWN STRENGTH — Home Workout PWA"
+      },
+      excerpt: {
+        vi: "Ứng dụng web (PWA) hỗ trợ tự tập luyện sức mạnh tại nhà không cần phòng gym — chọn bài tập, theo dõi hiệp tập và duy trì thói quen mỗi ngày.",
+        en: "A Progressive Web App for bodyweight and home strength training — browse exercises, track sets, and stay consistent without a gym."
+      },
+      body: {
+        vi: `Ứng dụng tập thể dục tại nhà gọn nhẹ, có thể mở ngay trên trình duyệt hoặc cài ra màn hình chính điện thoại như app.
+
+## Tác dụng & Nội dung chính
+- Cung cấp bài tập và lộ trình rèn sức mạnh phù hợp để tự tập ngay tại nhà.
+- Hỗ trợ theo dõi buổi tập, thời gian nghỉ và giữ nhịp kỷ luật hàng ngày.`,
+        en: `A lightweight Progressive Web App built for training directly at home from any browser or mobile home screen.
+
+## Purpose & Content
+- Curated strength routines and movements designed for home spaces.
+- Built-in session tracking and timers to support daily consistency.`
+      }
+    },
     {
       id: "project-pro-sentinel-architecture",
       section: "project",
