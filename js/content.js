@@ -759,43 +759,7 @@ Share what clicked for you this week — even a modest note can be the exact map
 - Clean separation between ingestion workers and the live status dashboard.`
       }
     },
-    {
-      id: "project-open-zine-kit",
-      section: "project",
-      type: "personal",
-      theme: "ink",
-      featured: false,
-      date: "2026-11-10",
-      tags: ["dự án cá nhân", "web", "HTML/CSS/JS"],
-      meta: {
-        vi: "Cá nhân · Web tĩnh không backend",
-        en: "Personal · Zero-Backend Web"
-      },
-      externalUrl: "#perspectives",
-      imageUrl: "",
-      title: {
-        vi: "PHP // POV Zine — Trang web lưu giữ góc nhìn & nhật ký cá nhân tự chủ",
-        en: "PHP // POV Zine — Self-hosted personal publishing studio"
-      },
-      excerpt: {
-        vi: "Tự tay thiết kế một không gian web không phụ thuộc framework nặng hay mạng xã hội, có sẵn Studio soạn thảo và xuất file content.js ngay trên trình duyệt.",
-        en: "Hand-crafted a zero-framework personal website with an integrated browser Studio composer and one-click content.js export."
-      },
-      body: {
-        vi: `Mình muốn một trang web cá nhân đủ gọn để mở trực tiếp bằng file HTML, nhưng đủ cá tính để phản ánh đúng nhịp sống: viết góc nhìn, lưu dự án và ghi nhật ký tập luyện.
 
-## Các nguyên tắc thiết kế
-- Không phụ thuộc build tool phức tạp.
-- Chia tách rõ ràng 3 mảng nội dung: Góc nhìn, Dự án và Vận động hàng ngày.
-- Hỗ trợ song ngữ Việt - Anh mượt mà.`,
-        en: `I wanted a personal site light enough to open directly from an HTML file, yet expressive enough to hold my three pillars: perspectives, projects, and daily workouts.
-
-## Design principles
-- Zero heavy build tooling.
-- Clear separation across Perspectives, Projects, and Daily Fitness.
-- Seamless bilingual Vietnamese-English switching.`
-      }
-    },
     {
       id: "project-exp-voice-f0-lab",
       section: "project",
