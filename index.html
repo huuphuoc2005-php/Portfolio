@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHP // POV — Không gian PHP</title>
+  <meta name="description"
+    content="Không gian cá nhân lưu trữ góc nhìn, dự án cá nhân & chuyên môn, và nhật ký tập thể dục hàng ngày." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600;1,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Sticky Editorial Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="PHP // POV">
+        <span class="brand-mark" id="brand-mark">PHP // POV</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#perspectives" class="nav-link" data-i18n="navPerspectives">Góc nhìn</a>
+        <a href="#projects" class="nav-link" data-i18n="navProjects">Dự án</a>
+        <a href="#about" class="nav-link" data-i18n="navAbout">Bản thân</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="btn btn-outline btn-sm" aria-label="Switch language">
+          <span class="lang-pill-active" id="lang-label-vi">VI</span>
+          <span class="lang-sep">/</span>
+          <span id="lang-label-en">EN</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="btn btn-outline btn-sm mobile-only" aria-expanded="false"
+          aria-controls="mobile-nav" aria-label="Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#perspectives" class="mobile-nav-link" data-i18n="navPerspectives">Góc nhìn</a>
+        <a href="#projects" class="mobile-nav-link" data-i18n="navProjects">Dự án</a>
+        <a href="#about" class="mobile-nav-link" data-i18n="navAbout">Bản thân</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric Expressive Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow" id="hero-eyebrow">SỔ TAY PHP</div>
+          <h1 class="hero-title" id="hero-title">
+            Nơi lưu giữ những <span class="serif-accent">góc nhìn</span> của tôi, một con người bình thường.
+          </h1>
+          <p class="hero-subtitle" id="hero-subtitle">
+            Cuộc sống muôn màu và có nhiều khóc nhìn khác nhau của mỗi người và điều đó đã thôi thúc xã hội trở nên thú
+            vị và không ngừng phát triển.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#perspectives" class="btn btn-vermilion" data-i18n="heroExplore">Khám phá dòng chảy ↓</a>
+            <a href="#projects" class="btn btn-outline" data-i18n="heroProjects">Xem dự án ✦</a>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Mascot greeting banner">
+          <!-- Cute & Expressive Full-Height Waving Mascot Banner -->
+          <div id="mascot-card" class="mascot-card">
+            <div class="mascot-card-header">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="mono-label" data-i18n="mascotBadge">CHÀO BẠN</span>
+              <span class="mono-label mascot-hint" id="mascot-hint">Chạm vào mình !</span>
+            </div>
+
+            <button type="button" id="mascot-speech" class="mascot-speech" aria-live="polite">
+              Chào bạn ghé chơi! Hôm nay bạn thấy thế nào? 👋
+            </button>
+
+            <button type="button" id="mascot-stage" class="mascot-stage" aria-label="Interactive waving mascot">
+              <svg id="mascot-svg" viewBox="0 0 280 215" width="275" height="212" role="img"
+                aria-label="Linh vật vẫy tay chào">
+                <!-- Ground shadow -->
+                <ellipse cx="140" cy="198" rx="68" ry="10" fill="rgba(217, 249, 77, 0.25)" />
+
+                <!-- Floating Sparkles -->
+                <g class="mascot-sparkle">
+                  <path d="M44 46 L48 56 L58 60 L48 64 L44 74 L40 64 L30 60 L40 56 Z" fill="#D9F94D" stroke="#141414"
+                    stroke-width="2" />
+                  <circle cx="234" cy="40" r="6" fill="#FF4522" stroke="#141414" stroke-width="2" />
+                  <path d="M248 118 L251 124 L257 127 L251 130 L248 136 L245 130 L239 127 L245 124 Z" fill="#D9F94D" />
+                </g>
+
+                <g class="mascot-body-group">
+                  <!-- Left hanging arm -->
+                  <g class="mascot-arm-rest">
+                    <path d="M84 128 C64 134, 58 156, 72 164 C84 170, 94 156, 94 142" fill="#FFFDF8" stroke="#141414"
+                      stroke-width="3.5" stroke-linecap="round" />
+                  </g>
+
+                  <!-- Right waving arm -->
+                  <g class="mascot-arm-wave">
+                    <path d="M192 126 C214 114, 232 92, 226 70 C221 54, 202 58, 198 76 C195 90, 190 104, 184 114"
+                      fill="#FFFDF8" stroke="#141414" stroke-width="3.5" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                    <circle cx="215" cy="74" r="4" fill="#FF4522" opacity="0.65" />
+                    <!-- Motion lines -->
+                    <path d="M238 62 Q246 72 242 84" fill="none" stroke="#D9F94D" stroke-width="3"
+                      stroke-linecap="round" />
+                    <path d="M247 68 Q253 76 249 85" fill="none" stroke="#D9F94D" stroke-width="2.5"
+                      stroke-linecap="round" />
+                  </g>
+
+                  <!-- Feet -->
+                  <ellipse cx="114" cy="186" rx="18" ry="11" fill="#FF4522" stroke="#141414" stroke-width="3.5" />
+                  <ellipse cx="166" cy="186" rx="18" ry="11" fill="#FF4522" stroke="#141414" stroke-width="3.5" />
+
+                  <!-- Torso / Hoodie -->
+                  <path
+                    d="M84 120 C84 96, 196 96, 196 120 L200 166 C200 179, 182 184, 140 184 C98 184, 80 179, 80 166 Z"
+                    fill="#2248FF" stroke="#141414" stroke-width="3.5" />
+                  <!-- Volt lightning badge on hoodie -->
+                  <path d="M144 132 L131 151 L141 151 L136 168 L153 146 L142 146 Z" fill="#D9F94D" stroke="#141414"
+                    stroke-width="2.5" stroke-linejoin="round" />
+
+                  <!-- Cute Bear/Cat Ears -->
+                  <path d="M90 56 C78 32, 102 22, 114 42 Z" fill="#FFFDF8" stroke="#141414" stroke-width="3.5"
+                    stroke-linejoin="round" />
+                  <path d="M93 52 C87 38, 100 32, 108 43 Z" fill="#FF4522" />
+                  <path d="M190 56 C202 32, 178 22, 166 42 Z" fill="#FFFDF8" stroke="#141414" stroke-width="3.5"
+                    stroke-linejoin="round" />
+                  <path d="M187 52 C193 38, 180 32, 172 43 Z" fill="#FF4522" />
+
+                  <!-- Chubby Head -->
+                  <rect x="80" y="40" width="120" height="88" rx="44" fill="#FFFDF8" stroke="#141414"
+                    stroke-width="3.5" />
+
+                  <!-- Stylish Hair Tuft / Cap Visor Accent -->
+                  <path d="M126 40 C130 25, 144 22, 148 37 C154 27, 166 29, 162 41" fill="#D9F94D" stroke="#141414"
+                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+                  <!-- Rosy Cheeks -->
+                  <ellipse cx="101" cy="95" rx="9" ry="5.5" fill="#FF4522" opacity="0.45" />
+                  <ellipse cx="179" cy="95" rx="9" ry="5.5" fill="#FF4522" opacity="0.45" />
+
+                  <!-- Glasses Frame + Blinking Eyes -->
+                  <g class="mascot-eyes">
+                    <circle cx="118" cy="80" r="14" fill="#FFFDF8" stroke="#141414" stroke-width="3" />
+                    <circle cx="162" cy="80" r="14" fill="#FFFDF8" stroke="#141414" stroke-width="3" />
+                    <line x1="132" y1="80" x2="148" y2="80" stroke="#141414" stroke-width="3" />
+                    <circle cx="120" cy="80" r="6" fill="#141414" />
+                    <circle cx="160" cy="80" r="6" fill="#141414" />
+                    <circle cx="122" cy="77" r="2.2" fill="#FFFFFF" />
+                    <circle cx="162" cy="77" r="2.2" fill="#FFFFFF" />
+                  </g>
+
+                  <!-- Cute Smile -->
+                  <path d="M130 98 Q140 109 150 98" fill="none" stroke="#141414" stroke-width="3"
+                    stroke-linecap="round" />
+                </g>
+              </svg>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: Góc nhìn & Quan điểm (Perspectives & Opinions)
+         ==================================================================== -->
+    <section id="perspectives" class="content-section section-perspectives">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-index" data-i18n="perspectivesEyebrow">01 // GÓC NHÌN &amp; QUAN ĐIỂM</span>
+            <h2 class="section-title" data-i18n="perspectivesTitle">Những lát cắt tư duy &amp; suy ngẫm</h2>
+          </div>
+          <div class="section-head-right">
+            <p class="section-desc" data-i18n="perspectivesDesc"></p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div id="perspectives-filters" class="filter-pills" role="tablist" aria-label="Perspective filters"></div>
+          <div class="toolbar-controls">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input type="search" id="perspectives-search" class="search-input" placeholder="Tìm góc nhìn, thẻ tag..."
+                aria-label="Search perspectives" />
+            </div>
+            <select id="perspectives-sort" class="sort-select" aria-label="Sort perspectives">
+              <option value="newest" data-i18n="sortNewest">Mới nhất</option>
+              <option value="featured" data-i18n="sortFeatured">Nổi bật trước</option>
+              <option value="oldest" data-i18n="sortOldest">Cũ nhất</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="perspectives-grid" class="bento-grid"></div>
+
+        <div id="perspectives-empty" class="empty-state" hidden>
+          <p class="empty-title" data-i18n="emptyTitle">Không tìm thấy nội dung phù hợp.</p>
+          <p class="empty-desc" data-i18n="emptyDesc">Thử xóa bộ lọc hoặc viết một góc nhìn mới cho chủ đề này.</p>
+          <button type="button" id="reset-perspectives-btn" class="btn btn-outline" data-i18n="btnResetFilters">Xóa bộ
+            lọc</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: Dự án cá nhân & Chuyên môn (Personal & Professional Projects)
+         ==================================================================== -->
+    <section id="projects" class="content-section section-projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono-label section-index" data-i18n="projectsEyebrow">02 // DỰ ÁN CÁ NHÂN &amp; CHUYÊN
+              MÔN</span>
+            <h2 class="section-title" data-i18n="projectsTitle">Sản phẩm, chuyên môn &amp; thử nghiệm</h2>
+          </div>
+          <div class="section-head-right">
+            <p class="section-desc" data-i18n="projectsDesc">
+              Nơi lưu lại những dự án công việc chuyên môn, sản phẩm tự tay xây dựng và các thử nghiệm công nghệ nhỏ.
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div id="projects-filters" class="filter-pills" role="tablist" aria-label="Project filters"></div>
+          <div class="toolbar-controls">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input type="search" id="projects-search" class="search-input" placeholder="Tìm dự án, công nghệ..."
+                aria-label="Search projects" />
+            </div>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+
+        <div id="projects-empty" class="empty-state" hidden>
+          <p class="empty-title" data-i18n="emptyTitle">Không tìm thấy nội dung phù hợp.</p>
+          <p class="empty-desc" data-i18n="emptyProjectsDesc">Chưa có dự án nào khớp với bộ lọc hiện tại.</p>
+          <button type="button" id="reset-projects-btn" class="btn btn-outline" data-i18n="btnResetFilters">Xóa bộ
+            lọc</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Fitness Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div id="profile-card" class="profile-card">
+          <div class="profile-top">
+            <div class="profile-monogram" aria-hidden="true">
+              <svg viewBox="0 0 80 80" width="72" height="72">
+                <rect x="2" y="2" width="76" height="76" fill="#D9F94D" stroke="#141414" stroke-width="3" />
+                <circle cx="40" cy="34" r="18" fill="#FF4522" stroke="#141414" stroke-width="2.5" />
+                <path d="M16 74 C16 54, 64 54, 64 74" fill="#2248FF" stroke="#141414" stroke-width="2.5" />
+              </svg>
+            </div>
+            <div>
+              <span class="mono-label" data-i18n="authorLabel">TÁC GIẢ</span>
+              <h3 class="profile-name" id="author-name">Hữu Phước</h3>
+              <p class="profile-role" id="author-role"></p>
+            </div>
+          </div>
+          <p class="profile-bio" id="author-bio"></p>
+          <div class="profile-tags" id="author-tags"></div>
+          <div class="profile-links" id="social-links"></div>
+        </div>
+
+        <div id="fitness-showcase" class="fitness-showcase">
+          <div class="fitness-media">
+            <div id="film-roll-viewport" class="film-roll-viewport" aria-label="Activity film roll">
+              <div id="film-roll-track" class="film-roll-track"></div>
+            </div>
+          </div>
+
+          <div class="fitness-pitch">
+            <span id="fitness-eyebrow" class="mono-label section-index">03 // THỂ DỤC</span>
+            <h2 id="fitness-headline" class="fitness-headline">
+              Vận động &amp; <span class="serif-accent">nhịp sống mỗi ngày</span>.
+            </h2>
+            <p id="fitness-lead" class="fitness-lead"></p>
+            <blockquote id="fitness-tease" class="fitness-tease"></blockquote>
+            <div class="fitness-cta-row">
+              <a id="fitness-app-cta" href="#projects" class="btn btn-vermilion">Hóng / Trải nghiệm App Workout at Home
+                ↗</a>
+              <span id="fitness-app-status" class="fitness-status-pill">🚧 Đang hoàn thiện · Ứng dụng tập tại nhà</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-statement" data-i18n="footerStatement">
+          Viết để hiểu mình nghĩ gì. Chia sẻ để tìm người cùng tần số.
+        </p>
+        <p class="footer-meta">
+          © <span id="footer-year"></span> <span id="footer-author">Hữu Phước</span> — <span data-i18n="footerNote">Tự
+            host, không thuật toán, không theo dõi.</span>
+        </p>
+      </div>
+      <div class="footer-actions">
+        <button type="button" id="footer-lang-btn" class="btn btn-outline-light btn-sm" data-i18n="btnSwitchLang">Switch
+          to English</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reader Modal -->
+  <div id="reader-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="modal-dialog modal-reader">
+      <div class="reader-progress-track" aria-hidden="true">
+        <div id="reader-progress" class="reader-progress-bar"></div>
+      </div>
+      <div class="modal-topbar">
+        <div class="modal-topbar-left">
+          <span id="reader-section-badge" class="type-badge">GÓC NHÌN</span>
+          <span id="reader-type-badge" class="type-badge">ESSAY</span>
+          <span id="reader-date" class="mono-label"></span>
+          <span id="reader-readtime" class="mono-label"></span>
+        </div>
+        <div class="modal-topbar-actions">
+          <button type="button" id="reader-lang-btn" class="btn btn-outline btn-xs">EN</button>
+          <button type="button" id="reader-copy-btn" class="btn btn-outline btn-xs" data-i18n="btnCopyLink">Sao chép
+            link</button>
+          <button type="button" id="reader-delete-btn" class="btn btn-danger btn-xs" data-i18n="btnDelete">Xóa</button>
+          <button type="button" id="reader-close" class="btn btn-ink btn-xs" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <div id="reader-body-scroll" class="reader-scroll">
+        <div id="reader-cover" class="reader-cover"></div>
+        <header class="reader-header">
+          <p id="reader-subtitle" class="reader-subtitle" hidden></p>
+          <h2 id="reader-title" class="reader-title"></h2>
+          <p id="reader-excerpt" class="reader-excerpt"></p>
+          <div id="reader-tags" class="card-tags"></div>
+        </header>
+        <article id="reader-content" class="reader-content"></article>
+        <div id="reader-external-wrap" class="reader-external-wrap" hidden>
+          <a id="reader-external-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-vermilion"
+            data-i18n="btnOpenExternal">
+            Mở liên kết gốc ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption"
+    hidden>
+    <div class="modal-dialog modal-lightbox">
+      <div class="modal-topbar">
+        <span id="lightbox-caption" class="mono-label">01 / 01</span>
+        <button type="button" id="lightbox-close" class="btn btn-ink btn-xs" aria-label="Close">✕</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+        <div class="lightbox-nav">
+          <button type="button" id="lightbox-prev" class="btn btn-outline btn-xs">‹</button>
+          <button type="button" id="lightbox-next" class="btn btn-outline btn-xs">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="js/content.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+
+</html>
